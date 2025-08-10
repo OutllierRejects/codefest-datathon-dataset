@@ -1,0 +1,22 @@
+{
+  "title": "Road Issues Detection Dataset",
+  "id": "programmerrdai/road-issues-detection-dataset",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "computer vision",
+    "image classification",
+    "road safety",
+    "infrastructure",
+    "potholes",
+    "road damage",
+    "urban planning",
+    "smart cities",
+    "environmental monitoring"
+  ],
+  "collaborators": [],
+  "data": []
+}
